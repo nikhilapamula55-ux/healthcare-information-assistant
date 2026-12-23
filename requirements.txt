@@ -1,0 +1,6 @@
+gradio
+google-genai
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
